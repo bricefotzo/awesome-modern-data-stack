@@ -252,6 +252,7 @@ The **Modern Data Stack** refers to a collection of cloud-native tools and techn
 - [Preset](https://preset.io/) - Managed Apache Superset.
 - [Omni](https://omni.co/) - Shared-model BI platform.
 - [Holistics](https://www.holistics.io/) - Self-service BI platform with data modeling.
+- [Improvado AI Agent](https://improvado.io/products/ai-agent) - Conversational analysis and reporting for connected marketing data.
 
 
 ---
